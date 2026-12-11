@@ -1,0 +1,3 @@
+# Career & gameplay 0.3
+
+Club OVR, projected next-season league, retained reputation and transfer role previews. Instant simulation only when omitted from squad. Dutch cup (professional clubs excluding reserve teams; simplified draw), three European competitions (36-team league phases with 8/8/6 matches, top 8 direct, 9–24 playoff; single-leg knockout, ties decided by simulated penalties). Fixed simplified qualification places, no qualifying ties, foreign domestic leagues not simulated. Existing v1 save schema extended lazily; legacy season gets remaining cup fixtures and default European seed if eligible. Debug signing may differ; export before uninstalling. Shot direction tightened, defender reaction delayed, result animations. No real device testing.
