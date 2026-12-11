@@ -1,0 +1,3 @@
+# Matchday 0.2 alpha
+
+New match preview, animated abstract match view, live clock, selection status and dynamic substitutions. Original retro sprites, stadium crowd and synthesized sound. Two-step shooting, moving contact, keeper anticipation, defenders, physics and direct rebounds; no manual positioning. Speed 2x/4x/8x; only own league displayed. Existing localStorage key and v1 career schema retained. Debug keys from hosted runners may differ; do not uninstall a previous app before backing up. New text export/import under Historie. No physical Android testing; animated view is illustrative, not a 22-player physics simulation.
